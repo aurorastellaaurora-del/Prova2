@@ -1,0 +1,11 @@
+This is a test file.
+
+Purpose: Demonstrate test feature integration
+Date: 2025-11-25
+
+Test content:
+- Line 1: Basic functionality test
+- Line 2: File creation test
+- Line 3: Content validation test
+
+Status: Active
